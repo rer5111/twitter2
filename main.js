@@ -30,10 +30,8 @@ function main(newsD) {
 }
 
 function loadArticles() {
-    console.log(news)
     const container = document.getElementById("main-page");
     let candidates = news.filter(article => !shown.has(article.id));
-    console.log(candidates)
     
     if (candidates.length === 0) {
         candidates = [...news]; 
@@ -106,7 +104,7 @@ function createArticleHTML(article) {
             likes[tag] += likeBtn.classList.contains("liked") ? 1 : -1;
         });
         
-        console.log("Current user interests:", likes);
+        console.log("интересы: ", likes);
     });
     return card;
 }
